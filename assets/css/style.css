@@ -1,0 +1,117 @@
+:root {
+  --bg: #0b0f14;
+  --card: #111827;
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+  --accent: #00e5c0;
+  --border: rgba(255,255,255,0.08);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: Inter, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 18px 60px;
+  display: flex;
+  justify-content: space-between;
+  backdrop-filter: blur(14px);
+  background: rgba(11,15,20,0.7);
+  border-bottom: 1px solid var(--border);
+  z-index: 1000;
+}
+
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  margin-left: 25px;
+}
+
+nav a:hover { color: var(--accent); }
+
+.hero {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  padding: 140px 80px;
+  gap: 60px;
+}
+
+.status {
+  background: rgba(0,229,192,0.15);
+  color: var(--accent);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
+.hero h1 { font-size: 3.2rem; margin: 15px 0; }
+.hero h2 { color: var(--accent); }
+.hero-right img {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 24px;
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: 0 25px 60px rgba(0,0,0,0.7);
+}
+
+.buttons { margin-top: 30px; display: flex; gap: 15px; }
+
+.btn {
+  padding: 14px 28px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.btn.primary { background: var(--accent); color: #000; }
+.btn.outline { border: 1px solid var(--border); color: var(--text); }
+
+section { padding: 120px 80px; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+  gap: 20px;
+}
+
+.card, .action {
+  background: var(--card);
+  padding: 25px;
+  border-radius: 16px;
+  text-align: center;
+  color: var(--text);
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.card:hover, .action:hover {
+  transform: translateY(-6px);
+  border: 1px solid var(--accent);
+}
+
+.chat-btn {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  background: var(--accent);
+  color: #000;
+  padding: 14px 20px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+footer {
+  text-align: center;
+  padding: 40px;
+  color: var(--muted);
+}
+
